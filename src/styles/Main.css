@@ -1,0 +1,56 @@
+.main{
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: space-evenly;
+  height: 80vh;
+}
+.logo{
+  display: flex;
+  gap: 5px;
+  align-items: flex-end;
+}
+.logo span{
+  background-color: rgb(175, 165, 165);
+  font-size: 15px;
+  padding: 2px;
+  height: 22px;
+  margin-bottom: 5px;
+  border-radius: 5px;
+}
+.type-buttons{
+  height: 100px;
+  width: 100%;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-evenly;
+}
+
+.type-buttons button{
+  height: 40px;
+  width: 80px;
+  background-color: #fdfdff;
+  border: 1px solid gray;
+  border-radius: 20px;
+  font-weight: bold;
+  color: rgb(98, 97, 97);
+}
+.type-buttons button:hover{
+  border: 1px solid rgb(71, 70, 70);
+  cursor: pointer;
+}
+
+.play{
+  background-color: blueviolet;
+  height: 50px;
+  width: 120px;
+  border-radius: 15px;
+  color: white;
+  font-size: medium;
+  font-weight: 700;
+  border:none;
+  cursor: pointer;
+}
+.main p{
+  color: grey;
+}

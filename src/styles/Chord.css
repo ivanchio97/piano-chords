@@ -1,0 +1,49 @@
+.modal{
+  position: absolute;
+  height: 200px;
+  background-color: rgb(249, 248, 248);
+  padding: 10px;
+  display: flex;
+  justify-content: space-evenly;
+  align-items: center;
+  width: 325px;
+  top:50%;
+  border-radius: 20px;
+  color:black;
+  flex-direction: column;
+  transform: translate(-50%, -50%);
+  left:50%;
+  box-shadow: 0px 0px 10px gold;
+}
+
+.keyboard{
+  width: 300px;
+  border: 1px solid black;
+}
+.modal div{
+  width: 100%;
+  text-align: right;
+  margin-top: -10px;
+  padding-right: 10px;
+}
+.close-btn{
+  background-color: transparent;
+  border:none;
+  font-weight: bold;
+  font-size: 15px;
+  cursor: pointer;
+  color: rgb(25, 25, 25);
+
+}
+.bolitas{
+  
+  display: flex;
+  left:0;
+}
+.bolitas div{
+  height: 10px;
+  width: 10px;
+  background-color: blueviolet;
+  position: absolute;
+  border-radius: 50%;
+}

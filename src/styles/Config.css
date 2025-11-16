@@ -1,0 +1,61 @@
+
+.config{
+  color: white;
+  display:flex ;
+  flex-direction: column;
+  gap: 20px;
+}
+.btn{
+  background-color: #1e1e1e;
+  color: white;
+  height: 30px;
+  padding: 0 15px;
+  border-radius: 15px;
+  font-size: 18px;
+  border:none;
+}
+
+.btn-white{
+  background-color: #1e1e1e;
+  color: white;
+  height: 30px;
+  padding: 0 15px;
+  border-radius: 15px;
+  font-size: 18px;
+  border:1px solid white;
+  cursor: pointer;
+}
+.btn:active{
+  border: 1px solid white;
+}
+
+.btn:hover{
+  cursor: pointer;
+}
+.types{
+  display: flex;
+  justify-content: space-evenly;
+}
+.tones{
+  display: flex;
+  justify-content: space-evenly;
+  flex-wrap: wrap;
+  height: 100px;
+  gap: 20px;
+}
+.not-selected{
+  opacity: 0.5;
+  border:none;
+}
+.chords{
+  display: flex;
+  gap:10px;
+  flex-wrap: wrap;
+  text-align: center;
+}
+.gold{
+  color:goldenrod
+}
+.chord{
+  cursor: pointer;
+}

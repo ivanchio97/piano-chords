@@ -1,0 +1,17 @@
+.piano{
+  width: 100%;
+  height: 100px;
+  display: flex;
+}
+.black-note{
+  right: -10px;
+  height: 50%;
+  background-color: black;
+
+}
+.white-note{
+  height: 100%;
+  background-color: white;
+  flex: 1;
+  border: 1px solid gray;
+}
